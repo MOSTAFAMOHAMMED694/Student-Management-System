@@ -1,0 +1,27 @@
+# Visual Studio files
+.vs/
+*.VC.db
+*.opendb
+*.VC.opendb
+
+# Build folders
+x64/
+x86/
+Debug/
+Release/
+build/
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# User settings
+*.user
+*.suo
+
+# Temporary files
+ipch/
+*.ipch
